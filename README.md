@@ -135,3 +135,6 @@ São pontos de parada de um debug, ou seja se quiser fazer uma analise em uma pa
 ## Formatação de Números
 
 Especificar o número de espaços no qual se deseja escrever um determinado valor.
+
+## Expressões 
+
