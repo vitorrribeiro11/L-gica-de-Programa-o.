@@ -132,4 +132,6 @@ Algumas linguagens de programação fazem diferenciação entre letras minúscul
 
 São pontos de parada de um debug, ou seja se quiser fazer uma analise em uma parte do algoritmo sem ter que executar todas as partes para chegar nela, se faz um BreakingPoint. 
 
+## Formatação de Números
 
+Especificar o número de espaços no qual se deseja escrever um determinado valor.
