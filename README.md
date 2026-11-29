@@ -138,3 +138,5 @@ Especificar o número de espaços no qual se deseja escrever um determinado valo
 
 ## Expressões 
 
+![1795964204365.jpg](https://github.com/user-attachments/assets/510c4bfb-4aee-42e5-a6f7-53c7c4b5af28)
+
