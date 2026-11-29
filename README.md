@@ -140,3 +140,7 @@ Especificar o número de espaços no qual se deseja escrever um determinado valo
 
 ![1795964204365.jpg](https://github.com/user-attachments/assets/510c4bfb-4aee-42e5-a6f7-53c7c4b5af28)
 
+Ordem de Resolução de Expressões:
+
+![1795966567016.jpg](https://github.com/user-attachments/assets/83e1ccb3-5d9e-4850-9d89-65ac7d803f40)
+
